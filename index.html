@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131313">
+  <title>Завершённые проекты</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="slider.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="project-slider" aria-labelledby="projects-title" aria-roledescription="карусель">
+      <header class="project-slider__intro">
+        <h1 id="projects-title" class="project-slider__title">Завершённые<br>проекты</h1>
+        <p>На сайте представлена лишь часть наших работ. За 14 лет на строительном рынке
+          мы помогли более чем тысяче семей обновить свои дома.</p>
+      </header>
+
+      <nav class="project-slider__links" aria-label="Проекты"></nav>
+
+      <figure class="project-slider__figure">
+        <img class="project-slider__image" src="assets/admiral.jpg" width="679" height="482"
+             alt="Два тёмных кресла у окна в квартире ЖК «Адмирал»">
+      </figure>
+
+      <dl class="project-slider__details" aria-label="Характеристики проекта">
+        <div>
+          <dt>Город</dt>
+          <dd data-project-field="city"></dd>
+        </div>
+        <div>
+          <dt>Площадь</dt>
+          <dd data-project-field="area"></dd>
+        </div>
+        <div>
+          <dt>Срок ремонта</dt>
+          <dd data-project-field="duration"></dd>
+        </div>
+        <div>
+          <dt>Цена ремонта</dt>
+          <dd data-project-field="cost"></dd>
+        </div>
+      </dl>
+
+      <div class="project-slider__controls" role="group" aria-label="Управление слайдером">
+        <button class="project-slider__arrow project-slider__arrow--previous"
+                type="button" aria-label="Предыдущий проект"></button>
+        <div class="project-slider__dots" role="group" aria-label="Выбрать проект"></div>
+        <button class="project-slider__arrow project-slider__arrow--next"
+                type="button" aria-label="Следующий проект"></button>
+      </div>
+
+      <p class="visually-hidden" role="status" aria-atomic="true"></p>
+    </section>
+  </main>
+</body>
+</html>
